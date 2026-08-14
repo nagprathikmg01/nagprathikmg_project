@@ -36,18 +36,18 @@ export default function Header() {
 
       {/* Main Navbar */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-        {/* Candidate Identity / Brand Logo */}
+        {/* Candidate Identity / Brand Logo Box */}
         <a href="#" className="flex items-center gap-3 group">
           <div className="relative">
-            <div className="w-10 h-10 rounded-full bg-gradient-to-tr from-blue-600 to-indigo-600 p-[2px] shadow-md group-hover:shadow-blue-500/30 transition-all">
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-600 p-[2px] shadow-md group-hover:shadow-blue-500/30 transition-all overflow-hidden">
               <img 
                 src="/profile.jpg" 
                 onError={(e) => { e.target.src = '/profile.png'; }}
                 alt="Nag Prathik M G" 
-                className="w-full h-full object-cover rounded-full filter contrast-[1.05] brightness-[1.02]"
+                className="w-full h-full object-cover rounded-[10px] filter contrast-[1.05] brightness-[1.02]"
               />
             </div>
-            <div className="absolute bottom-0 right-0 w-3 h-3 bg-emerald-500 border-2 border-white rounded-full"></div>
+            <div className="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 bg-emerald-500 border-2 border-white rounded-full"></div>
           </div>
 
           <div>
@@ -105,7 +105,7 @@ export default function Header() {
 
           <div className="h-4 w-[1px] bg-slate-300 mx-1"></div>
 
-          {/* Working LinkedIn Link Fix */}
+          {/* LinkedIn Link */}
           <a
             href="https://www.linkedin.com/in/nag-prathik-m-g/"
             target="_blank"

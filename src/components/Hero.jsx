@@ -9,7 +9,6 @@ import {
   Database, 
   Terminal, 
   Flame, 
-  ArrowRight,
   ShieldCheck,
   GraduationCap,
   Linkedin,
@@ -102,7 +101,7 @@ export default function Hero() {
               </p>
             </div>
 
-            {/* Clear Candidate Summary / Description Highlight */}
+            {/* Candidate Profile Overview Box */}
             <div className="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-2">
               <div className="flex items-center gap-2 text-xs font-mono font-bold text-blue-700 uppercase tracking-wider">
                 <UserCheck className="w-4 h-4 text-blue-600" />
@@ -113,9 +112,8 @@ export default function Hero() {
               </p>
             </div>
 
-            {/* Action Buttons & Fixed LinkedIn Button */}
+            {/* Action Buttons */}
             <div className="flex flex-wrap items-center gap-3 pt-1">
-              {/* Main Portfolio Link */}
               <a
                 href="https://prathikrepo.vercel.app/"
                 target="_blank"
@@ -126,7 +124,6 @@ export default function Hero() {
                 <ExternalLink className="w-4 h-4 text-white" />
               </a>
 
-              {/* Working LinkedIn Link */}
               <a
                 href="https://www.linkedin.com/in/nag-prathik-m-g/"
                 target="_blank"
@@ -137,7 +134,6 @@ export default function Hero() {
                 <span>LinkedIn Profile</span>
               </a>
 
-              {/* View Resume */}
               <a
                 href="#resume"
                 className="px-4 py-3 rounded-xl font-semibold text-sm text-slate-700 hover:text-slate-900 bg-slate-100 hover:bg-slate-200 transition-all flex items-center gap-2"
@@ -181,41 +177,38 @@ export default function Hero() {
 
           </div>
 
-          {/* Right Column: Clear & Clean Profile Photo & Core Stack */}
+          {/* Right Column: Full Square / Box Profile Photo Frame */}
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
-            <div className="w-full max-w-sm glass-card-light rounded-3xl p-6 relative border border-slate-200/90 shadow-xl glass-card-hover group">
+            <div className="w-full max-w-sm glass-card-light rounded-3xl p-5 relative border border-slate-200 shadow-xl glass-card-hover group">
               
-              {/* Clear Profile Photo Container */}
-              <div className="relative mx-auto w-44 h-44 sm:w-52 sm:h-52 mb-5">
+              {/* Full Rectangular Box Profile Photo Container */}
+              <div className="relative w-full aspect-[4/4.5] mb-5 rounded-2xl overflow-hidden border-2 border-blue-500/80 shadow-lg group/img bg-slate-100">
                 
-                {/* Glowing Subtle Accent Ring */}
-                <div className="absolute -inset-1 bg-gradient-to-r from-blue-500 via-indigo-500 to-purple-500 rounded-full blur-md opacity-40 group-hover:opacity-75 transition-opacity"></div>
-                
-                {/* Clean, Crisp Circular Frame */}
-                <div className="relative w-full h-full rounded-full p-1 bg-white border-2 border-blue-500/80 shadow-lg overflow-hidden group/img">
-                  <img
-                    src="/profile.jpg"
-                    onError={(e) => { e.target.src = '/profile.png'; }}
-                    alt="Nag Prathik M G Profile"
-                    className="w-full h-full object-cover rounded-full filter contrast-[1.05] brightness-[1.02] saturate-[1.05]"
-                  />
+                {/* Full Box Profile Image - Crisp, Clean & Uncropped */}
+                <img
+                  src="/profile.jpg"
+                  onError={(e) => { e.target.src = '/profile.png'; }}
+                  alt="Nag Prathik M G Clear Profile Photo"
+                  className="w-full h-full object-cover object-center filter contrast-[1.04] brightness-[1.02] saturate-[1.05] transition-transform duration-500 group-hover/img:scale-105"
+                />
 
-                  {/* Zoom Lightbox Trigger Overlay */}
-                  <button
-                    onClick={() => setPhotoModalOpen(true)}
-                    className="absolute inset-0 bg-slate-900/40 opacity-0 group-hover/img:opacity-100 transition-opacity flex flex-col items-center justify-center text-white rounded-full backdrop-blur-xs cursor-pointer"
-                    title="Click to view clear photo"
-                  >
-                    <ZoomIn className="w-6 h-6 mb-1 text-white" />
-                    <span className="text-[10px] font-mono font-bold uppercase tracking-wider">Expand Photo</span>
-                  </button>
-                </div>
-
-                {/* Status Pill on Photo */}
-                <div className="absolute bottom-1 right-1 bg-white border border-emerald-300 text-emerald-700 text-[10px] font-mono font-bold px-2.5 py-1 rounded-full flex items-center gap-1.5 shadow-md">
+                {/* Status Badge Tag on Top Corner of Photo Box */}
+                <div className="absolute top-3 right-3 bg-white/95 backdrop-blur-md border border-emerald-300 text-emerald-800 text-[11px] font-mono font-bold px-3 py-1 rounded-xl flex items-center gap-1.5 shadow-md">
                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
                   Eonexea AI Ready
                 </div>
+
+                {/* Click to Expand Lightbox Overlay */}
+                <button
+                  onClick={() => setPhotoModalOpen(true)}
+                  className="absolute inset-0 bg-slate-900/40 opacity-0 group-hover/img:opacity-100 transition-opacity flex flex-col items-center justify-center text-white backdrop-blur-xs cursor-pointer"
+                  title="Click to expand full clear photo"
+                >
+                  <div className="p-3 rounded-2xl bg-white/20 border border-white/40 shadow-xl flex items-center gap-2">
+                    <ZoomIn className="w-5 h-5 text-white" />
+                    <span className="text-xs font-mono font-bold uppercase tracking-wider text-white">Full View Photo</span>
+                  </div>
+                </button>
               </div>
 
               {/* Identity Header */}
@@ -227,7 +220,7 @@ export default function Hero() {
                 </div>
               </div>
 
-              {/* Core Stack Breakdown Requirement */}
+              {/* Core Stack Breakdown */}
               <div className="space-y-2.5 pt-4 border-t border-slate-200">
                 <div className="flex items-center justify-between text-xs">
                   <span className="text-slate-600 font-mono text-[11px] font-bold uppercase tracking-wider flex items-center gap-1">
@@ -265,36 +258,38 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* Profile Photo Lightbox Modal */}
+      {/* Full Photo Box Lightbox Modal */}
       {photoModalOpen && (
         <div 
-          className="fixed inset-0 z-50 bg-slate-900/80 backdrop-blur-md flex items-center justify-center p-4 animate-in fade-in duration-200"
+          className="fixed inset-0 z-50 bg-slate-900/85 backdrop-blur-md flex items-center justify-center p-4 animate-in fade-in duration-200"
           onClick={() => setPhotoModalOpen(false)}
         >
           <div 
-            className="relative max-w-md w-full bg-white rounded-3xl p-6 shadow-2xl border border-slate-200 text-center space-y-4"
+            className="relative max-w-lg w-full bg-white rounded-3xl p-6 shadow-2xl border border-slate-200 text-center space-y-4"
             onClick={(e) => e.stopPropagation()}
           >
             <button
               onClick={() => setPhotoModalOpen(false)}
-              className="absolute top-4 right-4 p-2 rounded-full bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors"
+              className="absolute top-4 right-4 p-2 rounded-full bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors z-10"
+              aria-label="Close photo preview"
             >
               <X className="w-5 h-5" />
             </button>
 
-            <div className="w-64 h-64 mx-auto rounded-2xl overflow-hidden border-2 border-blue-500 shadow-xl">
+            {/* Full Box Photo inside Modal */}
+            <div className="w-full aspect-[4/5] rounded-2xl overflow-hidden border-2 border-blue-500 shadow-xl bg-slate-100">
               <img
                 src="/profile.jpg"
                 onError={(e) => { e.target.src = '/profile.png'; }}
-                alt="Nag Prathik M G Clear Profile"
-                className="w-full h-full object-cover filter contrast-[1.05] brightness-[1.02]"
+                alt="Nag Prathik M G Full Profile Photo"
+                className="w-full h-full object-cover filter contrast-[1.04] brightness-[1.02]"
               />
             </div>
 
             <div className="space-y-1">
-              <h4 className="text-lg font-bold text-slate-900">Nag Prathik M G</h4>
-              <p className="text-xs text-slate-500 font-mono">Final Year Information Science & Engg. @ NMIT</p>
-              <p className="text-xs text-blue-600 font-semibold pt-1">Polymath Innovae Fellowship Candidate</p>
+              <h4 className="text-xl font-extrabold text-slate-900">Nag Prathik M G</h4>
+              <p className="text-xs text-slate-600 font-mono font-medium">Final Year Information Science & Engg. @ NMIT</p>
+              <p className="text-xs text-blue-700 font-bold pt-1">Polymath Innovae Fellowship Candidate 2026</p>
             </div>
           </div>
         </div>
