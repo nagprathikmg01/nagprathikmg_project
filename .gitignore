@@ -1,3 +1,8 @@
+# Raw root source assets (processed in /public)
+VID_*.mp4
+ChatGPT Image*.png
+Nag Prathik M G_Resume.pdf
+
 # Logs
 logs
 *.log
@@ -13,9 +18,6 @@ report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
 # Dependency directories
 node_modules/
 jspm_packages/
-
-# Snowpack dependency directory (https://snowpack.dev/)
-web_modules/
 
 # TypeScript storage
 *.tsbuildinfo
